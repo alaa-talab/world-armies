@@ -4,7 +4,17 @@ A free fan-made mod for Command & Conquer Generals: Zero Hour. Fourteen real arm
 
 ![A column of Jordanian M60 Phoenix tanks crossing the desert](docs/jordan-column.webp)
 
-**In development.** There is no download yet. This page shows the work; every picture is from the running game or its launcher.
+**[Download World Armies 9.0](https://github.com/alaa-talab/world-armies/releases/latest)** (public beta, free). You need your own copy of Generals and Zero Hour.
+
+Every picture on this page is from the running game or its launcher.
+
+## Install
+
+1. Open the [download page](https://github.com/alaa-talab/world-armies/releases/latest) and download `WorldArmies-9.0-Setup.exe` (1.5 GB).
+2. Start it.
+3. Start World Armies from your desktop and press PLAY. The launcher finds your Zero Hour (Steam, EA App or CD) and connects its files. Your own game is only read and stays as it is.
+
+Windows 10 or 11, 64 bit. World Armies needs about 5 GB of free space, and the download another 1.5 GB. This is a beta: please report faults under [Issues](https://github.com/alaa-talab/world-armies/issues).
 
 ## What is in it
 
@@ -47,7 +57,8 @@ The original engine cannot land an aircraft on a ship that is sailing. This vers
 
 - **Build.** About 46,000 lines of Python write the units, weapons, maps and battles and pack them for the game.
 - **Vehicles.** Many start as a free 3D model by another maker, are cut into hull, turret, gun and wheels, and are rebuilt for the game. Jordan's M60 went from 117,000 triangles to 12,000. The rest are drawn for this mod.
-- **Engine.** Built on [GeneralsGameCode](https://github.com/TheSuperHackers/GeneralsGameCode) by TheSuperHackers, who look after the source code EA released under the GPL. The carrier landings and other changes touch 20 of its files. When the mod is released, the changed engine source will be released with it.
+- **Engine.** Built on [GeneralsGameCode](https://github.com/TheSuperHackers/GeneralsGameCode) by TheSuperHackers, who look after the source code EA released under the GPL. The carrier landings and other changes touch 31 of its files. The changed source code is on the download page (`WorldArmies-9.0-source.zip`, GPL 3).
+- **Voices.** All of them are made by a computer. AI tools helped to build this mod.
 - **Tests.** A test run plays all 42 battles by itself in about three minutes.
 
 ![The World Armies launcher](docs/launcher.webp)
@@ -71,7 +82,7 @@ EA has not endorsed and does not support this product. Command & Conquer General
 - **١٩ خريطة** لأماكن حقيقية، خمس منها في البحر.
 - **هبوط حقيقي على حاملة الطائرات**: الطائرة تقلع وتقاتل وتعود وتهبط على السفينة وهي تتحرك.
 
-المود ما زال قيد التطوير ولا يوجد رابط تحميل حاليًا.
+**[تحميل جيوش العالم ٩.٠](https://github.com/alaa-talab/world-armies/releases/latest)** (نسخة تجريبية مجانية). تحتاج نسختك الأصلية من جنرالز وزيرو أور. حمّل الملف `WorldArmies-9.0-Setup.exe` وشغّله.
 
 شركة EA لا تدعم هذا المود ولم توافق عليه رسميًا. هذا مشروع مجاني من محبي اللعبة وليس للبيع.
 
